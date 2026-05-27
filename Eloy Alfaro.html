@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eloy Alfaro</title>
+    <link rel="stylesheet" href="A.css">
+</head>
+<body>
+    
+    <section id="imag">
+      
+  </section>
+    
+    <section id="Datos">
+        <div class="container">  
+
+              <section id="image">
+            <div class="collage-container">
+    <div class="foto-collage foto-grande">
+        <img src="/Alfaro/Retrato_de_Eloy_Alfaro,_obra_de_Enrique_Gomezjurado..png" alt="Atahualpa Rey">
+    </div>
+    <div class="foto-collage">
+        <img src="/Alfaro/29216964_1156374651172251_1038190975236702208_n.jpg" alt="Cuarto del Rescate">
+    </div>
+    <div class="foto-collage">
+        <img src="/Alfaro/attractive_1706.jpg" alt="Imperio Inca">
+    </div>
+    <div class="foto-collage foto-mediana">
+        <img src="/Alfaro/eloy-alfaro-delgado-el-paladin-de-las-libertades-ecuador221.com_.ec_.png" alt="Captura de Atahualpa">
+    </div>
+</div>
+      </section>
+
+        <div class="titulo">
+        <h1>Eloy Alfaro</h1>
+        </div>  
+
+       <div class="carta">
+        <h3>Information </h3>
+        <p>Born: Montecristi, Manabí, 25 June 1842 <br><br>
+        Died: Quito, 28 January 1912 <br><br>
+        President of Ecuador: 1895 – 1901 and 1906 – 1911 <br><br>
+        Family: Manuel Alfaro González (father), María Natividad Delgado López (mother) <br><br>
+        </p>
+        </div>    
+        </div>
+    </section>
+
+    <section id="Historia">
+        <div class="cont">
+            <div class="ini">
+                <h1>History</h1>
+            </div>
+            <div class="prol">
+                <p>
+                    Eloy Alfaro was a prominent political figure in Ecuadorian history. 
+                    He served as the President of Ecuador from 1895 to 1901 and again from 1906 to 1911. 
+                    His presidency was marked by significant reforms and modernization efforts. <br><br>
+                    was known as the Viejo Luchador ("Old Warrior") for playing a central role in the Liberal 
+                    Revolution of 1895 and having fought conservatism for almost 30 years.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="Habilidades">
+        <div class="nido">
+            <div class="lit">
+                <h1>Public works</h1>
+            </div>
+            <div class="rar">
+                <p>
+                    * Education & Secularization: <br>
+                    Transformed the educational system by placing it under state control, making public education secular, 
+                    free, and accessible to everyone. <br><br>
+                    * Infrastructure & Unification: <br>
+                    The Trans-Andean Railway, his greatest engineering feat, connecting the port city of Guayaquil 
+                    to the highland capital of Quito. This united the coastal and highland regions 
+                    economically and culturally. <br><br>
+                    * Human Rights & Civil Society: <br>
+                    Was a pioneer for women's rights in Ecuador, naming the first woman to a public office 
+                    (Matilde Hidalgo was later empowered during this era) and legalizing civil divorce. <br>
+                     Improved conditions for indigenous peoples by abolishing forced labor and the mandatory 
+                     tribute systems that had oppressed them. <br><br>
+                    * Military & Political Impact: <br>
+                    Fought in countless military campaigns against conservative authoritarian regimes before 
+                    officially taking the presidency from 1895 to 1901 and again from 1906 to 1911. 
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Curiosidades">
+        <div class="tam">
+            <div class="lit">
+                <h1>Death</h1>
+            </div>
+            <div class="rar">
+                <p>
+                    Eloy Alfaro died on January 28, 1912, during a violent, politically 
+                    motivated event in Quito known as the Hoguera Bárbara (The Barbaric Pyre). 
+                    The former Ecuadorian president and several of his loyal allies were dragged 
+                    through the streets and incinerated by an angry mob <br> <br>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div>
+        <button type="submit" onclick="window.location.href='index.html';">Regresar</button>
+    </div>
+    
+<audio id="musica-fondo" src="Audios/Patria Alfaro.mp3" loop></audio>
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const musica = document.getElementById('musica-fondo');
+            if (musica) {
+                musica.volume = 0.5; // Volumen sutil
+                
+                // Intenta reproducir solo
+                musica.play().catch(error => {
+                    // Si el navegador bloquea el autoplay, se activa al primer clic en la pantalla
+                    document.addEventListener('click', () => {
+                        musica.play();
+                    }, { once: true });
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>

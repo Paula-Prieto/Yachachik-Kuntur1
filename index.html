@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia datos</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./java.JS"></script>
+</head>
+
+<header class="header-sistema">
+    <div class="logo-contenedor">
+        <img src="Yachachik Kuntur.png" alt="Yachachik Kuntur Logo" class="logo-img">
+    </div>
+
+</header>
+
+<body>
+    <div class="container"> 
+        <h1>Decisions Through the History</h1>
+    </div>
+
+    <section id="Instrucciones">
+        <div class="cont">
+            <p>
+                ¡Welcome traveler! In this section you could find the information and history of each character, and of course play the game based on the life of one of them! The choice is yours.
+            </p>
+        </div>
+    </section>
+
+
+<section id="ima">
+    <img id="condor" src="/personaje/neutral.png" alt="">
+</section>
+
+    <section>
+        <div class="options">
+            <div class="chat-bubble">
+        <p class="chat-title"> Companion Guide:</p>
+        <p class="chat-text">What do you want to do today?</p>
+    </div>
+    
+    <div class="chat-options">
+    <button onclick="scrollSeccion('juego')" 
+            onmouseenter="cambiarSkin('/personaje/happy.png')" 
+            onmouseleave="restaurarSkin()">
+            1. Want to play
+    </button>
+
+    <button onclick="scrollSeccion('colors')" 
+            onmouseenter="cambiarSkin('/personaje/proud.png')" 
+            onmouseleave="restaurarSkin()">
+            2. Want to see the characters
+    </button>
+</div>
+    </section>
+
+    <section id="juego">
+        <div class="ga">
+            <h1>Game<br></h1> 
+        </div>
+        <div class="instrucciones">
+            <p>
+                ¡Let's play! This section contains the game, where you can choose your favorite character and make decisions that will affect their story.
+            </p>
+        </div>
+        <div class="game-window">
+        <h2 id="game-title">✨ MISSION 1: THE RESCUE</h2>
+        
+        <div class="game-text-box">
+            <p id="game-text">September 25, 1828. You are Manuela Sáenz. You hear heavy footsteps outside the palace. Conspirators are coming to assassinate Simón Bolívar! What is your choice?</p>
+        </div>
+        
+        <div class="game-choices">
+            <button id="choice1" onclick="elegirOpcion(1)">Option A: Tell Bolívar to jump out the window.</button>
+            <button id="choice2" onclick="elegirOpcion(2)">Option B: Take a sword and fight the soldiers.</button>
+        </div>
+    </div>
+    </section>
+
+    <section id="colors">
+        <div class="name">
+            <h1>Characters<br></h1>
+        </div>
+        <div class="per">
+            <a href="Atahualpa.html">
+                <button>Atahualpa</button>
+            </a>
+            <a href="Matilde Hidalgo.html">
+                <button>Matilde Hidalgo</button>
+            </a>
+           
+            <a href="Eloy Alfaro.html">
+                <button>Eloy Alfaro</button>
+            </a>
+        </div>
+        <div class="so">
+            <a href="Manuela Saenz.html">
+                <button>Manuela Saenz</button>
+            </a>
+            <a href="Eugenio Espejo.html">
+                <button>Eugenio Espejo</button>
+            </a>
+            <a href="Julio Jaramillo.html">
+                <button>Julio Jaramillo</button>
+            </a>
+        </div>
+    </section>
+
+    <button id="btn-subir" onclick="volverArriba()">⬆️</button>
+</body>
+</html>

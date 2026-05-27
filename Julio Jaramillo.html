@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Julio Jaramillo</title>
+    <link rel="stylesheet" href="A.css">
+</head>
+<body>
+    
+    <section id="imag">
+      
+  </section>
+    
+    <section id="Datos">
+        <div class="container">  
+
+              <section id="image">
+            <div class="collage-container">
+    <div class="foto-collage foto-grande">
+        <img src="/JJ/juliojaramillo-fatalidad.webp" alt="Atahualpa Rey">
+    </div>
+    <div class="foto-collage">
+        <img src="/JJ/jj.png" alt="Cuarto del Rescate">
+    </div>
+    <div class="foto-collage">
+        <img src="/JJ/0d4998ed7c12b55eabd749931bd4eb42_XL-1024x691.jpg" alt="Imperio Inca">
+    </div>
+    <div class="foto-collage foto-mediana">
+        <img src="/JJ/1-crop-u105195.jpg" alt="Captura de Atahualpa">
+    </div>
+</div>
+      </section>
+
+        <div class="titulo">
+        <h1>Julio Jaramillo</h1>
+        </div>  
+
+       <div class="carta">
+        <h3>Information </h3>
+        <p>Born: Guayaquil, 1 October 1935 <br><br>
+        Died: Guayaquil, 9 February 1978 <br><br>
+        known as "El Ruiseñor de América," was an iconic Ecuadorian singer and musician. <br><br>
+        Family: Pantaleón Jaramillo (father), Apolonia Laurido (mother), Pepe Jaramillo (Eldest brother) <br><br>
+        </p>
+        </div>    
+        </div>
+    </section>
+
+    <section id="Historia">
+        <div class="cont">
+            <div class="ini">
+                <h1>History</h1>
+            </div>
+            <div class="prol">
+                <p>
+                    He became a symbol of national identity across Latin America. He recorded over 2,000 
+       songs spanning boleros, pasillos, and valses, most notably his signature hit "Nuestro Juramento"
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Habilidades">
+        <div class="nido">
+            <div class="lit">
+                <h1>Career</h1>
+            </div>
+            <div class="rar">
+                <p>
+                    Julio Alfredo Jaramillo Laurido, his childhood was marked by tragedy; 
+                    he lost his father at a young age. Despite growing up in humble circumstances 
+                    in Guayaquil, he possessed a profound natural talent for music. Against the 
+                    initial wishes of his mother, he began singing in public with his older brother, 
+                    Pepe, performing local venues and radio shows <br> <br>
+                    In 1955, Jaramillo skyrocketed to regional fame with the release of the waltz "Fatalidad". 
+                    Shortly after, his rendition of "Nuestro Juramento" cemented his status as a legendary figure 
+                    in Latin American music. He toured extensively across Latin America, collaborated with prominent 
+                    artists like Daniel Santos and Olimpo Cárdenas, and was even dubbed the "Frank Sinatra of Latin 
+                    America" by international media
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Curiosidades">
+        <div class="tam">
+            <div class="lit">
+                <h1>Legacy</h1>
+            </div>
+            <div class="rar">
+                <p>
+                    Jaramillo passed away at the age of 42. His death brought the country to a standstill, 
+                    with hundreds of thousands of mourners gathering to pay their respects to the beloved 
+                    singer. <br> <br>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div>
+        <button type="submit" onclick="window.location.href='index.html';">Regresar</button>
+    </div>
+
+    <audio id="musica-fondo" src="Audios/jj guitarra.mp3" loop></audio>
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const musica = document.getElementById('musica-fondo');
+            if (musica) {
+                musica.volume = 0.5; // Volumen sutil
+                
+                // Intenta reproducir solo
+                musica.play().catch(error => {
+                    // Si el navegador bloquea el autoplay, se activa al primer clic en la pantalla
+                    document.addEventListener('click', () => {
+                        musica.play();
+                    }, { once: true });
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

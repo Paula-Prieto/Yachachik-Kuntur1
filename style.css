@@ -1,0 +1,530 @@
+body {
+    background-image: url(pasiaje-2.png);
+    background-repeat: no-repeat; 
+    
+    /* 2. ¡EFECTO COHETE! Estira la foto para que cubra absolutamente TODA la pantalla sin deformarse */
+    background-size: cover; 
+    
+    /* 3. ¡FIJO COMO ESTATUA! Hace que el fondo se quede quieto mientras el contenido se desliza encima */
+    background-attachment: fixed; 
+    
+    /* 4. Centra el paisaje para que se vea lo más bonito del medio */
+    background-position: center;
+    height: 90vh;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    font-family: sans-serif;
+    margin-top: 50px;
+ 
+ }
+
+.header-sistema {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    
+    height: 120px; 
+    
+    background-color: rgba(10, 10, 10, 0.85);
+    backdrop-filter: blur(5px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    box-sizing: border-box;
+    border-bottom: 2px solid #00f7ff;
+    box-shadow: 0 4px 15px rgba(0, 247, 255, 0.3);
+    z-index: 10000;
+}
+
+
+.logo-img {
+    height: 110px; 
+    width: auto;
+    object-fit: contain;
+    padding: 5px 0;
+    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.2));
+}
+
+
+main, .hero-section, #inicio { 
+    margin-top: 120px; 
+}
+
+ h1 {
+    color: rgb(250, 248, 248);
+    -webkit-text-stroke-color: rgb(0, 0, 0);
+    -webkit-text-stroke-width: 2px;
+    font-size: 60px;
+}
+
+.container{
+    --glow-color: rgb(23, 141, 56);
+    --glow-spread-color: rgba(25, 111, 23, 0.781);
+    --enhanced-glow-color: rgb(51, 154, 52);
+    
+    
+    --btn-color: rgba(46, 84, 51, 0.6); 
+    
+    border: .25em solid var(--glow-color);
+    padding: 0.5em 2em;
+    color: var(--glow-color);
+    font-size: 40px;
+    font-weight: bold;
+    
+    background-color: var(--btn-color);
+    
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    border-radius: 0.5em;
+    outline: none;
+    box-shadow: 0 0 1em .25em var(--glow-color),
+    0 0 4em 1em var(--glow-spread-color),
+    inset 0 0 .75em .25em var(--glow-color);
+    text-shadow: 0 0 .5em var(--glow-color);
+    position: relative;
+    transition: all 0.3s;
+}
+
+header .container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.cont {
+    display: flex;
+    justify-content: center;
+    margin-block: 60px;
+    margin-bottom: 50px;
+    margin-left: 200px;
+    width: 800px;
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    font-weight: bold;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 1.5em;
+    outline: none;
+    box-shadow: 0 0 1em .25em rgb(0, 0, 0),
+    0 0 4em 1em rgba(0, 0, 0, 0.6),
+    inset 0 0 .75em .25em rgb(0, 0, 0);
+}
+
+#ima img {
+    pointer-events: none;
+    filter: drop-shadow(0 0 10px rgba(75, 37, 118, 0.8));
+    animation: flotar 3s ease-in-out infinite;
+    flex-grow: 0.4;
+    object-fit: cover;
+   display: block;
+   max-width: 100%;
+   margin: 0 auto;
+   margin-top: 1px;
+   margin-block: 2px;
+    margin-bottom: 300px;
+    margin-left: 40px;
+    margin-right: 200px;
+    width: fit-content;
+   height: auto;
+   float: right;
+   float:inline-end;
+}
+
+@keyframes flotar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); } /* Sube un poco */
+}
+
+.options {
+    display: flex;
+    justify-content: center;
+    margin-block: 60px;
+    margin-bottom: 50px;
+    margin-left: 200px;
+    margin-top: 100px;
+    width: 800px;
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    font-weight: bold;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 1.5em;
+    outline: none;
+    box-shadow: 0 0 1em .25em rgb(0, 0, 0),
+    0 0 4em 1em rgba(0, 0, 0, 0.6),
+    inset 0 0 .75em .25em rgb(0, 0, 0);
+}
+.chat-options {
+    position: relative;
+   z-index: 10;
+    float: left;
+    display: block;
+    margin-right: 50px;
+    margin-left: 100px;
+    margin-top: 60px;
+    width: 500px;
+    font-family: sans-serif;
+}
+
+.chat-bubble {
+    background-color: rgba(46, 84, 51, 0.6); /* Verde transparente como tu contenedor */
+    border: 2px solid rgb(75, 37, 118); /* Tu morado neón */
+    box-shadow: 0 0 1em rgba(92, 59, 181, 0.7);
+    border-radius: 20px 20px 20px 0px; /* Forma de burbuja de chat */
+    padding: 15px;
+    color: white;
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.chat-title {
+    font-size: 30px !important;
+    font-weight: bold;
+    color: #accfb7 !important;
+}
+
+.chat-text {
+    font-size: 25px !important;
+    color: aliceblue !important;
+}
+
+
+.chat-options button {
+    display: block;
+    width: 100%;
+    background: rgb(3, 3, 3);
+    color: rgb(137, 247, 243); /* Celeste brillante */
+    border: 2px solid rgb(57, 131, 155);
+    padding: 10px;
+    margin-bottom: 60px;
+    font-size: 20px;
+    text-align: left;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+.chat-options button:hover {
+    box-shadow: 0 0 10px rgb(137, 247, 243);
+    transform: scale(1.03);
+}
+
+#juego {
+    justify-content: center;
+    align-items: center;
+    margin: 80px auto;
+    width: 90%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    clear: both;
+    margin-block: 600px;
+    margin-bottom: 300px;
+    margin-top: 400px;
+    margin-left: 580px;
+    width: 800px;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 1.5em;
+    outline: none;
+    box-shadow: 0 0 1em .25em rgb(0, 0, 0),
+    0 0 4em 1em rgba(0, 0, 0, 0.6),
+    inset 0 0 .75em .25em rgb(0, 0, 0);
+}
+
+.game-window {
+    background-color: rgba(3, 3, 3, 0.85); /* Fondo oscuro semitransparente */
+    border: .2em solid #00f7ff; /* Neón celeste/cyan para diferenciarlo del rosa */
+    box-shadow: 0 0 1.5em rgba(0, 247, 255, 0.5), 
+                inset 0 0 .5em rgba(0, 247, 255, 0.3);
+    border-radius: 20px;
+    padding: 30px;
+    width: 100%;
+    text-align: center;
+    margin-top: 40px;
+}
+
+#game-title {
+    color: #00f7ff;
+    text-shadow: 0 0 .5em #00f7ff;
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-family: sans-serif;
+}
+
+/* Caja del texto de la historia */
+.game-text-box {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.game-text-box p {
+    font-size: 22px !important;
+    color: #fff !important;
+    text-align: center !important;
+    line-height: 1.5;
+}
+
+/* Contenedor de botones de decisión */
+.game-choices {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Botones del juego */
+.game-choices button {
+    background: #000;
+    color: #fff;
+    border: 2px solid #ff00bb; /* Bordes rosa neón */
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px #ff00bb;
+    box-shadow: 0 0 10px rgba(255, 0, 187, 0.2);
+}
+
+/* Efecto Hover en los botones del juego */
+.game-choices button:hover {
+    background: #ff00bb;
+    color: #000;
+    box-shadow: 0 0 20px #ff00bb;
+    text-shadow: none;
+    transform: scale(1.02);
+}
+
+#colors {
+    display: flex;
+    align-items: center;
+    flex-direction: flex;
+    clear: both;
+    margin-block: 60px;
+    margin-bottom: 300px;
+    margin-left: 200px;
+}
+
+.name {
+    display: block;
+    align-items: center;
+    flex-direction: column;
+    clear: both;
+    margin-block: 80px;
+    margin-bottom: 300px;
+    margin-left: 60px;
+    width: 400px;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 1.5em;
+}
+
+.per button {
+    clear: both;
+   display: block;
+   justify-content: center;
+   margin-block: 20px;
+   margin-bottom: 10px;
+   margin-right: 50px;
+   margin-left: 100px;
+   width: 300px;
+   --glow-color:rgb(232, 54, 211);
+   --glow-spread-color: rgba(248, 129, 193, 0.781);
+   --enhanced-glow-color: rgb(238, 165, 232);
+   --btn-color:rgb(3, 3, 3);
+   border: .25em solid var(--glow-color);
+   padding: 1em 3em;
+   color: var(--glow-color);
+   font-size: 25px;
+   font-weight: bold;
+   background-color: var(--btn-color);
+   border-radius: 0.5em;
+   outline: none;
+   box-shadow: 0 0 1em .25em var(--glow-color),
+   0 0 4em 1em var(--glow-spread-color),
+   inset 0 0 .75em .25em var(--glow-color);
+   text-shadow: 0 0 .5em var(--glow-color);
+   position: relative;
+   transition: all 0.3s;
+}
+
+.per button:after{
+pointer-events: none;
+position: relative;
+top: 120%;
+left: 0;
+height: 100%;
+width: 100%;
+background-color: var(--glow-spread-color);
+filter: blur(2em);
+opacity: .7;
+transform: perspective(1.5em) rotateX(35deg) scale(1, .6);
+}
+
+.per button:hover{
+    color: var(--btn-color);
+    background-color: var(--glow-color);
+    box-shadow: 0 0 1em .25em var(--glow-color),
+    0 0 4em 2em var(--glow-spread-color)
+    inset 0 0 .75em .25em var(--glow-color);
+
+}
+.per button:active{
+    box-shadow: 0 0 0.6em .25em var(--glow-color),
+    0 0 2.5em 2em var(--glow-spread-color)
+    inset 0 0 .5em .25em var(--glow-color);
+
+}
+
+.so button {
+    clear: both;
+    display: block;
+    justify-content: center;
+    margin-block: 20px;
+    margin-bottom: 10px;
+    margin-left: 130px;
+    width: 360px;
+    --glow-color:rgb(200, 53, 210);
+    --glow-spread-color: rgba(109, 28, 117, 0.781);
+    --enhanced-glow-color: rgb(189, 25, 244);
+    --btn-color:rgb(3, 3, 3);
+    border: .25em solid var(--glow-color);
+    padding: 1em 3em;
+    color: var(--glow-color);
+    font-size: 25px;
+    font-weight: bold;
+    background-color: var(--btn-color);
+    border-radius: 0.5em;
+    outline: none;
+    box-shadow: 0 0 1em .25em var(--glow-color),
+    0 0 4em 1em var(--glow-spread-color),
+    inset 0 0 .75em .25em var(--glow-color);
+    text-shadow: 0 0 .5em var(--glow-color);
+    position: relative;
+    transition: all 0.3s;
+ }
+ .so button:after{
+ pointer-events: none;
+ position: absolute;
+ top: 120%;
+ left: 0;
+ height: 100%;
+ width: 100%;
+ background-color: var(--glow-spread-color);
+ filter: blur(2em);
+ opacity: .7;
+ transform: perspective(1.5em) rotateX(35deg) scale(1, .6);
+ }
+ .so button:hover{
+     color: var(--btn-color);
+     background-color: var(--glow-color);
+     box-shadow: 0 0 1em .25em var(--glow-color),
+     0 0 4em 2em var(--glow-spread-color)
+     inset 0 0 .75em .25em var(--glow-color);
+ 
+ }
+ .so button:active{
+     box-shadow: 0 0 0.6em .25em var(--glow-color),
+     0 0 2.5em 2em var(--glow-spread-color)
+     inset 0 0 .5em .25em var(--glow-color);
+ 
+ }
+
+ .os button {
+    display: flex;
+    justify-content: center;
+    align-items:last baseline;
+    margin-block: 5px;
+    margin-bottom: 10px;
+    margin-left: 150px;
+    width: 350px;
+    --glow-color:rgb(57, 131, 155);
+    --glow-spread-color: rgba(59, 162, 181, 0.781);
+    --enhanced-glow-color: rgb(137, 247, 243);
+    --btn-color:rgb(3, 3, 3);
+    border: .25em solid var(--glow-color);
+    padding: 1em 3em;
+    color: var(--glow-color);
+    font-size: 25px;
+    font-weight: bold;
+    background-color: var(--btn-color);
+    border-radius: 0.5em;
+    outline: none;
+    box-shadow: 0 0 1em .25em var(--glow-color),
+    0 0 4em 1em var(--glow-spread-color),
+    inset 0 0 .75em .25em var(--glow-color);
+    text-shadow: 0 0 .5em var(--glow-color);
+    position: relative;
+    transition: all 0.3s;
+ }
+ .os button:after{
+ pointer-events: none;
+ position: absolute;
+ top: 120%;
+ left: 0;
+ height: 100%;
+ width: 100%;
+ background-color: var(--glow-spread-color);
+ filter: blur(2em);
+ opacity: .7;
+ transform: perspective(1.5em) rotateX(35deg) scale(1, .6);
+ }
+ .os button:hover{
+     color: var(--btn-color);
+     background-color: var(--glow-color);
+     box-shadow: 0 0 1em .25em var(--glow-color),
+     0 0 4em 2em var(--glow-spread-color)
+     inset 0 0 .75em .25em var(--glow-color);
+ 
+ }
+ .os button:active{
+     box-shadow: 0 0 0.6em .25em var(--glow-color),
+     0 0 2.5em 2em var(--glow-spread-color)
+     inset 0 0 .5em .25em var(--glow-color);
+ 
+ }
+
+a{
+    text-decoration: none;
+}
+.res{
+    margin-bottom: 180px;
+}
+
+#btn-subir {
+    /* 1. ESTA ES LA LÍNEA CRUCIAL: Lo congela en la pantalla sin importar el scroll */
+    position: fixed; 
+    
+    /* 2. Lo ubica a 25 píxeles de la esquina inferior derecha */
+    bottom: 25px;
+    right: 25px;
+    
+    /* 3. Empieza oculto para que no estorbe en el mero inicio, JS lo muestra al bajar */
+    display: flex; 
+    
+    /* Tus estilos neón brutales */
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #00f7ff; 
+    border: 2px solid #00f7ff;
+    box-shadow: 0 0 10px #00f7ff;
+    font-size: 24px;
+    padding: 10px 15px;
+    border-radius: 50%; 
+    cursor: pointer;
+    
+    /* 4. Hace que se pinte POR ENCIMA de todas tus secciones y fotos */
+    z-index: 9999; 
+    
+    transition: all 0.3s ease;
+}

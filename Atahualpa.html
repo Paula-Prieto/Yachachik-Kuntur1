@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amanda</title>
+    <link rel="stylesheet" href="./A.css">
+</head>
+<body>
+    
+    <section id="Datos">
+        <div class="container">  
+
+        <div class="titulo">
+        <h1>Atahualpa</h1>
+        </div>  
+
+        <section id="image">
+            <div class="collage-container">
+    <div class="foto-collage foto-grande">
+        <img src="/Atahualpa/atahualpa_2.jpg" alt="Atahualpa Rey">
+    </div>
+    <div class="foto-collage">
+        <img src="/Atahualpa/Brooklyn_Museum_-_Atahualpa,_Fourteenth_Inca,_1_of_14_Portraits_of_Inca_Kings_-_overall.jpg" alt="Cuarto del Rescate">
+    </div>
+    <div class="foto-collage">
+        <img src="/Atahualpa/Atahualpa Inca Yupanqui.jpg" alt="Imperio Inca">
+    </div>
+    <div class="foto-collage foto-mediana">
+        <img src="/Atahualpa/cuando-murio-Atahualpa.jpg" alt="Captura de Atahualpa">
+    </div>
+</div>
+      </section>
+
+       <div class="carta">
+        <h3>Information: </h3>
+        <p>Born: Quito, 1500 <br>
+        Died: Cajamarca, current Peru, 1533 <br>
+        Inca Emperor: 1525-1533 <br> 
+        Family: Huayna Capac (father), Mama Ocllo (mother), Huáscar (brother) <br>
+        </p>
+        </div>    
+        </div>
+    </section>
+
+    <section id="Historia">
+        <div class="cont">
+            <div class="ini">
+                <h1>History</h1>
+            </div>
+            <div class="prol">
+                <p>
+                    When Huayna Cápac died around 1527, the empire was left without a clear successor. 
+                    Two brothers emerged as rivals: <br> <br> 
+
+Huáscar, who controlled Cusco, the traditional capital of the Inca Empire <br> <br> 
+
+Atahualpa, who held strong support in the northern territories around Quito <br> <br> 
+
+What followed was a brutal civil war that stretched across the Andes. <br> 
+
+Atahualpa’s forces, composed of experienced northern generals and warriors, eventually defeated Huáscar. 
+After years of conflict, Atahualpa emerged victorious and became the undisputed ruler of the Inca Empire. <br> 
+
+But this victory came at a terrible moment. <br> 
+
+As the empire recovered from civil war, a small and unknown group of foreigners was moving through the Andes.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Habilidades">
+        <div class="nido">
+            <div class="lit">
+                <h1>The Arrival of the Spanish</h1>
+            </div>
+            <div class="rar">
+                <p>
+                    In 1532, the Spanish conquistador Francisco Pizarro arrived in the Andes 
+                    with fewer than two hundred soldiers. <br> <br>
+
+Compared to the vast armies of the Inca Empire, their force was insignificant. 
+Yet they possessed two things the Inca had never encountered: <br><br>
+
+* horses <br>
+
+* steel weapons and firearms<br><br>
+
+More importantly, they used deception and surprise.<br>
+
+Atahualpa agreed to meet Pizarro in the city of Cajamarca in November 1532. 
+The Inca ruler arrived with thousands of attendants but very few armed soldiers, 
+believing the meeting to be a diplomatic encounter. <br><br>
+
+Instead, it became one of the most shocking ambushes in world history. 
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Curiosidades">
+        <div class="tam">
+            <div class="lit">
+                <h1>The Capture of Atahualpa</h1>
+            </div>
+            <div class="rar">
+                <p>
+                    As Atahualpa entered the square of Cajamarca, 
+                    Spanish soldiers hidden around the plaza suddenly attacked. <br><br>
+
+Within minutes, the Spanish forces overwhelmed the unarmed Inca attendants. 
+In the chaos and confusion, Atahualpa was captured. <br><br>
+
+The emperor of the largest empire in the Americas had fallen into the hands of fewer than two hundred men. <br><br>
+
+The capture of Atahualpa effectively paralyzed the Inca political system. 
+Without the emperor, the empire could not function normally. <br><br>
+
+But Atahualpa still believed he could negotiate his freedom.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div>
+        <button type="submit" onclick="window.location.href='index.html';">Regresar</button>
+    </div>
+
+    <audio id="musica-fondo" src="Audios/Andina Atahualpa.mp3" loop></audio>
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const musica = document.getElementById('musica-fondo');
+            if (musica) {
+                musica.volume = 0.5; // Volumen sutil
+                
+                // Intenta reproducir solo
+                musica.play().catch(error => {
+                    // Si el navegador bloquea el autoplay, se activa al primer clic en la pantalla
+                    document.addEventListener('click', () => {
+                        musica.play();
+                    }, { once: true });
+                });
+            }
+        });
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eugenio Espejo</title>
+    <link rel="stylesheet" href="A.css">
+</head>
+<body>
+    
+    <section id="imag">
+      
+  </section>
+    
+    <section id="Datos">
+        <div class="container">  
+
+              <section id="image">
+            <div class="collage-container">
+    <div class="foto-collage foto-grande">
+        <img src="/Espejo/main espejo.png" alt="Atahualpa Rey">
+    </div>
+    <div class="foto-collage">
+        <img src="/Espejo/Eugenio_Espejo_(por_Manuel_Salas_Alzamora).jpg" alt="Cuarto del Rescate">
+    </div>
+    <div class="foto-collage">
+        <img src="/Espejo/Francisco_Eugenio_de_Santa.jpg" alt="Imperio Inca">
+    </div>
+    <div class="foto-collage foto-mediana">
+        <img src="/Espejo/Espejo.jpg" alt="Captura de Atahualpa">
+    </div>
+</div>
+      </section>
+
+        <div class="titulo">
+        <h1>Eugenio Espejo</h1>
+        </div>  
+
+       <div class="carta">
+        <h3>Information </h3>
+        <p>Born: Quito, 21 February 1747 <br><br>
+        Died: Quito, 1795 <br><br>
+        was an Ecuadorian medical pioneer, writer, lawyer, and philosopher. 
+        He overcame racial discrimination to become a leading intellectual of the Americas. 
+        Espejo founded the city's first newspaper and library, famously advocating for independence, 
+        public hygiene, and human rights <br><br>
+        Family: Luis de la Cruz Chuzhig (father), Catalina Aldaz (mother), 
+        Manuela de la Santa Cruz y Espejo (Sister), Juan Pablo Espejo (younger brother) 
+        & María Ignacia Figueroa (Younger sister) <br><br>
+        </p>
+        </div>    
+        </div>
+    </section>
+
+    <section id="Historia">
+        <div class="cont">
+            <div class="ini">
+                <h1>History</h1>
+            </div>
+            <div class="prol">
+                <p>
+                    Eugenio Espejo’s early life was marked by his passion for knowledge and his commitment to 
+                    self-improvement. Despite his family’s modest economic situation, Espejo received a solid 
+                    education. He worked alongside his father, Luis de la Cruz Chuzhig, at the Hospital de la 
+                    Misericordia, gaining practical medical knowledge.
+
+Despite facing racial discrimination, Eugenio Espejo displayed remarkable perseverance and dedication 
+to his education. He successfully completed his studies in both medicine and law.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Habilidades">
+        <div class="nido">
+            <div class="lit">
+                <h1>Achievements</h1>
+            </div>
+            <div class="rar">
+                <p>
+                    * Medical Pioneer and Hygienist: <br>
+                    Espejo’s contributions to the field of medicine were groundbreaking 
+                    for his time. His treatise on sanitary conditions in colonial Ecuador
+                    showcased his understanding of hygiene and disease transmission. In this 
+                    treatise, Espejo delved into the importance of cleanliness, the role of 
+                    microorganisms in spreading diseases, and the need for improved sanitation practices. <br><br>
+
+                    * Journalism and Enlightenment Ideas: <br>
+                    As the founder of Quito’s first newspaper, Primicias de la Cultura de Quito, 
+                    Eugenio Espejo established himself as a pioneering journalist and disseminator 
+                    of enlightenment ideas. Through his writings, he aimed to educate the public and 
+                    foster critical thinking. Espejo’s satirical works, inspired by the philosophy of 
+                    the Age of Enlightenment, critiqued the lack of education, economic mismanagement, 
+                    corruption, and cultural aspects of the Audiencia of Quito. These works earned him 
+                    both admiration and persecution from the colonial authorities. <br><br>
+                    
+                    * Ecuador’s first librarian: <br>
+                    Eugenio Espejo is considered Ecuador’s first librarian and worked in the Quito Public 
+                    Library in 1791, at which time he was in charge of nearly 40,000 volumes.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Curiosidades">
+        <div class="tam">
+            <div class="lit">
+                <h1>Death</h1>
+            </div>
+            <div class="rar">
+                <p>
+                    Espejo's radical ideas and harsh critiques of the Spanish monarchy 
+                    led to frequent persecution. He was exiled for a period in the 1780s, 
+                    and upon his return to Quito, he continued his revolutionary work. 
+                    He was ultimately imprisoned for conspiracy in 1795 and died in jail of 
+                    dysentery that same year at the age of 48. Today, he is remembered as one of 
+                    the founding fathers of Ecuador.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div>
+        <button type="submit" onclick="window.location.href='index.html';">Regresar</button>
+    </div>
+    
+<audio id="musica-fondo" src="Audios/Pobre Corazón Eugenio.mp3" loop></audio>
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const musica = document.getElementById('musica-fondo');
+            if (musica) {
+                musica.volume = 0.5; // Volumen sutil
+                
+                // Intenta reproducir solo
+                musica.play().catch(error => {
+                    // Si el navegador bloquea el autoplay, se activa al primer clic en la pantalla
+                    document.addEventListener('click', () => {
+                        musica.play();
+                    }, { once: true });
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>

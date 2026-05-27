@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matilde Hidalgo</title>
+    <link rel="stylesheet" href="A.css">
+</head>
+<body>
+    
+    <section id="imag">
+      
+  </section>
+    
+    <section id="Datos">
+        <div class="container">  
+
+              <section id="image">
+            <div class="collage-container">
+    <div class="foto-collage foto-grande">
+        <img src="/Matilde/621789455_1342046631300202_4697951532490101433_n.jpg" alt="Atahualpa Rey">
+    </div>
+    <div class="foto-collage">
+        <img src="/Matilde/derecho-al-voto-de-Matiilde-Hidalgo-de-Procel-191x300.jpg" alt="Cuarto del Rescate">
+    </div>
+    <div class="foto-collage">
+        <img src="/Matilde/Matilde_Hidalgo_de_Procel.jpg" alt="Imperio Inca">
+    </div>
+    <div class="foto-collage foto-mediana">
+        <img src="/Matilde/matilde-hidalgo-de-procel-9.jpg" alt="Captura de Atahualpa">
+    </div>
+</div>
+      </section>
+
+        <div class="titulo">
+        <h1>Matilde Hidalgo de Procel</h1>
+        </div>  
+
+       <div class="carta">
+        <h3>Information </h3>
+        <p>Born: Loja, 29 september 1889 <br><br>
+        Died: Guayaquil, 20 february 1974 <br><br>
+        The first woman in Latin America to vote in a national election and 
+        the first woman to earn a medical degree in Ecuador. <br><br>
+        Family: Juan Manuel Hidalgo Pauta (father), Carmen Navarro del Castillo (mother), Antonio Hidalgo (Eldest brother) <br><br>
+        </p>
+        </div>    
+        </div>
+    </section>
+
+    <section id="Historia">
+        <div class="cont">
+            <div class="ini">
+                <h1>History</h1>
+            </div>
+            <div class="prol">
+                <p>
+                    she was permitted to enter Bernardo Valdivieso College of Loja thanks to the efforts of her 
+                    brother Antonio. During her six years there she was ostracized by peers, and even forced to 
+                    listen to Catholic mass from outside the church's entrance. Despite this, she succeeded in her 
+                    studies and graduated with academic honors. <br> <br>
+
+She went on to study medicine and get her Master's Degree at the University of Azuay in Cuenca, 
+where she garnered the highest grades possible of the program. This accomplishment allowed her to further 
+her studies at the Central University of Quito where she earned her doctorate, becoming the first female 
+Ecuadorian doctor.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Habilidades">
+        <div class="nido">
+            <div class="lit">
+                <h1>Public office</h1>
+            </div>
+            <div class="rar">
+                <p>
+                    She was the first woman to run for public office in Ecuador, and she won, 
+                    but through ballot manipulation the position was filled by a man, 
+                    under whom she was allowed to be his elected deputy. She later ran for, and won, 
+                    positions in city council, and became vice-president of the council.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Curiosidades">
+        <div class="tam">
+            <div class="lit">
+                <h1>Her other studies</h1>
+            </div>
+            <div class="rar">
+                <p>
+                    Dra. Hidalgo practiced medicine in Guayaquil until 1949, when she obtained a scholarship to 
+                    specialize in pediatrics, neurology and dietetics in Argentina. Upon returning to Ecuador, 
+                    she dedicated herself to developing social works, which led to an appointment as 
+                    Vice President of the House of Ecuadorian Culture, and also as president of honor and life for 
+                    the Red Cross in El Oro. <br> <br>
+
+She died of a stroke at age 84 in the city of Guayaquil on February 20, 1974. Even today she is remembered
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div>
+        <button type="submit" onclick="window.location.href='index.html';">Regresar</button>
+    </div>
+    
+<audio id="musica-fondo" src="Audios/Alma en los labios Matilde.mp3" loop></audio>
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const musica = document.getElementById('musica-fondo');
+            if (musica) {
+                musica.volume = 0.5; // Volumen sutil
+                
+                // Intenta reproducir solo
+                musica.play().catch(error => {
+                    // Si el navegador bloquea el autoplay, se activa al primer clic en la pantalla
+                    document.addEventListener('click', () => {
+                        musica.play();
+                    }, { once: true });
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>

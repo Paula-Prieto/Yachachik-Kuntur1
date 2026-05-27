@@ -1,0 +1,229 @@
+body {
+    background-image: url(pasiaje-2.png);
+    height: 90vh;
+    background-size: cover;
+    background-position: center;
+    text-align: right;
+    font-family: sans-serif;
+    margin: 20px;
+ 
+ }
+
+.titulo {
+    display: block;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+ h1{
+   color: rgb(255, 255, 255);
+    -webkit-text-stroke-color: rgb(0, 0, 0);
+    -webkit-text-stroke-width: 2px;
+    font-size: 60px;
+    display: block;
+    justify-content: center;
+    text-align: center;
+     margin: 80px;
+     padding: 20px;
+ }
+
+h3 {
+   text-align: left;
+   color: aliceblue;
+   display: flex;
+    font-size: 50px;
+}
+
+p {
+   text-align: initial;
+   color: aliceblue;
+    display: flex;
+    font-size: 30px;
+    margin: 3px;
+}
+
+.collage-container {
+    float: left;
+    width: 600px; /* Ajusta el ancho para que quepa bien junto a la biografía */
+    margin: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Crea 2 columnas perfectas */
+    gap: 12px; /* Espacio entre las fotos del collage */
+}
+
+/* Estilo base para cada tarjeta de foto del collage */
+.foto-collage {
+    background: #000;
+    border-radius: 10px;
+    overflow: hidden; /* Corta los bordes de la foto para que se adapten al redondeado */
+    border: 2px solid rgb(75, 37, 118); /* Tu morado neón base */
+    box-shadow: 0 0 10px rgba(92, 59, 181, 0.5);
+    transition: all 0.3s ease;
+}
+
+/* Hace que las imágenes llenen su espacio perfectamente */
+.foto-collage img {
+    width: 120%;
+    height: 100%;
+    object-fit: cover; /* Ajusta la foto sin que se estire feo */
+    display: block;
+}
+
+/* LA MAGIA: Hace que la primera foto sea más grande y ocupe dos filas */
+.foto-grande {
+    grid-row: span 2; 
+    border-color: #ff00bb; /* Color rosa neón para que resalte la principal */
+    box-shadow: 0 0 15px rgba(255, 0, 187, 0.6);
+}
+
+.foto-mediana {
+   display: flex;
+   width: 600px;
+   height: 280px;
+   grid-column: span 2;
+    border-color: #00d0ff; /* Color celeste neón para las fotos secundarias */
+    box-shadow: 0 0 10px rgba(0, 208, 255, 0.5);
+}
+
+/* Efecto interactivo: cuando pasas el mouse por encima de una foto, brilla más */
+.foto-collage:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 20px #00f7ff; /* Brillo celeste al pasar el mouse */
+    border-color: #00f7ff;
+}
+
+#Datos .carta {
+   width: fit-content;
+   max-width: 900px;
+   text-align:initial;
+   padding: 2px 50px;
+   display: inline-flex;
+   flex-direction: column;
+   justify-content: initial;
+   margin-top: 2px;
+    --glow-color:rgb(121, 147, 84);
+   --glow-spread-color: rgba(15, 246, 61, 0.781);
+   --enhanced-glow-color: rgb(183, 243, 146);
+   --btn-color:rgb(87, 207, 97);
+   border: .15em solid var(--glow-color);
+   color: rgb(--glow-color);
+   background-color: var(--btn-color);
+   border-radius: 0.2em;
+   box-shadow: 0 0 1em .25em var(--glow-color),
+   0 0 4em 1em var(--glow-spread-color),
+   inset 0 0 .75em .25em var(--glow-color);
+   text-shadow: 0 0 .5em var(--glow-color);
+   border-radius: 35px 0px 35px 0px;
+-moz-border-radius: 35px 0px 35px 0px;
+-webkit-border-radius: 35px 0px 35px 0px;
+border: 2px solid #82f332;
+
+}
+
+#Datos .cuadro-texto {
+   width: fit-content;
+   max-width: 900px;
+   text-align: initial;
+}
+
+
+#Historia {
+   display: flex;
+   width: fit-content;
+   align-items: initial;
+   text-align: left;
+   margin-left: 800px;
+   margin-top: 40px;
+    --glow-color:rgb(20, 17, 209);
+   --glow-spread-color: rgba(26, 77, 186, 0.781);
+   --enhanced-glow-color: rgb(62, 129, 252);
+   --btn-color:rgb(116, 135, 200);
+   border: .15em solid var(--glow-color);
+   color: var(--glow-color);
+   background-color: var(--btn-color);
+   border-radius: 0.2em;
+   box-shadow: 0 0 1em .25em var(--glow-color),
+   0 0 4em 1em var(--glow-spread-color),
+   inset 0 0 .75em .25em var(--glow-color);
+   text-shadow: 0 0 .5em var(--glow-color);
+   border-radius: 35px 0px 35px 0px;
+-moz-border-radius: 35px 0px 35px 0px;
+-webkit-border-radius: 35px 0px 35px 0px;
+border: 2px solid #00d0ff;
+}
+
+.prol {
+   text-align: left;
+   margin: 2%;
+}
+
+#Habilidades .nido {
+   text-align: center;
+   margin: 5%;
+    --glow-color:rgb(181, 12, 233);
+   --glow-spread-color: rgba(162, 51, 193, 0.781);
+   --enhanced-glow-color: rgb(165, 22, 242);
+   --btn-color:rgb(182, 100, 185);
+   border: .15em solid var(--glow-color);
+   color: var(--glow-color);
+   background-color: var(--btn-color);
+   border-radius: 0.2em;
+   box-shadow: 0 0 1em .25em var(--glow-color),
+   0 0 4em 1em var(--glow-spread-color),
+   inset 0 0 .75em .25em var(--glow-color);
+   text-shadow: 0 0 .5em var(--glow-color);
+   border-radius: 35px 0px 35px 0px;
+-moz-border-radius: 35px 0px 35px 0px;
+-webkit-border-radius: 35px 0px 35px 0px;
+border: 2px solid #ff00fb;
+}
+
+#Curiosidades .tam{
+   text-align: initial;
+   text-align: center;
+   margin: 5%;
+   padding: 10px 15px;
+   --glow-color:rgb(233, 12, 200);
+   --glow-spread-color: rgba(193, 51, 165, 0.781);
+   --enhanced-glow-color: rgb(242, 22, 198);
+   --btn-color:rgb(199, 85, 155);
+   border: .15em solid var(--glow-color);
+   color: var(--glow-color);
+   background-color: var(--btn-color);
+   border-radius: 0.2em;
+   box-shadow: 0 0 1em .25em var(--glow-color),
+   0 0 4em 1em var(--glow-spread-color),
+   inset 0 0 .75em .25em var(--glow-color);
+   text-shadow: 0 0 .5em var(--glow-color);
+   border-radius: 35px 0px 35px 0px;
+-moz-border-radius: 35px 0px 35px 0px;
+-webkit-border-radius: 35px 0px 35px 0px;
+border: 2px solid #ff00bb;
+}
+
+#Curiosidades ul{
+   margin-left: 50px;
+   text-align: initial;
+   color: aliceblue;
+    font-size: 25px;
+}
+
+#Curiosidades li{
+   margin: 10px 0px;
+   font-weight: bold;
+}
+
+button {
+   padding: 30px 50px; /* Ajusta el tamaño del botón */
+   font-size: 40px; /* Ajusta el tamaño del texto */
+   background-color: #5a8e5b; /* Color de fondo del botón */
+   color: rgb(244, 245, 158); /* Color del texto */
+   border: gold; /* Quita el borde del botón */
+   border-radius: 8px; /* Añade bordes redondeados */
+   cursor: pointer; /* Cambia el cursor al pasar sobre el botón */
+   position:inherit;
+   left: 50%; /* Alinea el botón al centro horizontal */
+   top: 50%; /* Alinea el botón al centro vertical */
+   transform: translate(-50%, -50%); 
+ }

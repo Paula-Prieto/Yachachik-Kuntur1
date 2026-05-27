@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuela Saenz</title>
+    <link rel="stylesheet" href="A.css">
+</head>
+<body>
+    
+    <section id="imag">
+      
+  </section>
+    
+    <section id="Datos">
+        <div class="container">  
+
+              <section id="image">
+            <div class="collage-container">
+    <div class="foto-collage foto-grande">
+        <img src="/Manuela/Manuela_Saenz.png" alt="Atahualpa Rey">
+    </div>
+    <div class="foto-collage">
+        <img src="/Manuela/manuela_saenz_360.jpg" alt="Cuarto del Rescate">
+    </div>
+    <div class="foto-collage">
+        <img src="/Manuela/Manuela_Sáenz_(retrato_de_la_época).jpg" alt="Imperio Inca">
+    </div>
+    <div class="foto-collage foto-mediana">
+        <img src="/Manuela/001089522W.jpg" alt="Captura de Atahualpa">
+    </div>
+</div>
+      </section>
+
+        <div class="titulo">
+        <h1>Manuela Saenz</h1>
+        </div>  
+
+       <div class="carta">
+        <h3>Information </h3>
+        <p>Born: Quito, 27 December 1727 <br><br>
+        Died: Paita, Perú, 23 November 1856 <br><br>
+        South American revolutionary, spy, and Bolívar’s chief political advisor. <br><br>
+        Family: Simón Sáenz de Vergara (father), María Joaquina Aizpuru (mother), Josefa Sáenz (Half sister) <br><br>
+        </p>
+        </div>    
+        </div>
+    </section>
+
+    <section id="Historia">
+        <div class="cont">
+            <div class="ini">
+                <h1>History</h1>
+            </div>
+            <div class="prol">
+                <p>
+                    Was a passionate Ecuadorian revolutionary and intellectual. 
+                    Best known as the devoted lover and political confidante of Simón Bolívar, 
+                    she earned the title "Libertadora del Libertador" by saving his life during 
+                    a 1828 assassination attempt. Sáenz was a fierce champion of women's rights 
+                    and Latin American independence. <br>
+                    Born into an aristocratic, yet scandalous background as the illegitimate 
+                    daughter of a Spanish nobleman and a local creole woman, Sáenz was raised 
+                    and educated in Quito's Santa Catalina convent.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Habilidades">
+        <div class="nido">
+            <div class="lit">
+                <h1>The Bolívar Years</h1>
+            </div>
+            <div class="rar">
+                <p>
+                    In 1822, Sáenz left her husband to join the revolutionary forces and 
+                    met Simón Bolívar in Quito. Their immediate connection blossomed into 
+                    an eight-year romance and partnership. She accompanied him through 
+                    several military campaigns, organized intelligence networks, distributed 
+                    leaflets, and continuously rallied for women's rights. Her most famous act 
+                    of bravery occurred in Bogotá in 1828 during an assassination attempt, 
+                    where she stalled the attackers and allowed Bolívar to escape through a window.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Curiosidades">
+        <div class="tam">
+            <div class="lit">
+                <h1>Exile and Later Life</h1>
+            </div>
+            <div class="rar">
+                <p>
+                    After Bolívar’s death from tuberculosis in 1830, Sáenz faced severe 
+                    political persecution. She was exiled from Colombia and later from her 
+                    native Ecuador. She spent the final 24 years of her life in the quiet 
+                    port town of Paita, Peru. Despite living in poverty and surviving a 
+                    severe leg injury, she remained politically engaged, translated letters 
+                    for American whalers, and continued advocating for the independence 
+                    cause until her death in 1856.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div>
+        <button type="submit" onclick="window.location.href='index.html';">Regresar</button>
+    </div>
+    
+<audio id="musica-fondo" src="Audios/Vasija Barro Manuela.mp3" loop></audio>
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const musica = document.getElementById('musica-fondo');
+            if (musica) {
+                musica.volume = 0.5; // Volumen sutil
+                
+                // Intenta reproducir solo
+                musica.play().catch(error => {
+                    // Si el navegador bloquea el autoplay, se activa al primer clic en la pantalla
+                    document.addEventListener('click', () => {
+                        musica.play();
+                    }, { once: true });
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
